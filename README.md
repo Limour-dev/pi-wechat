@@ -4,31 +4,25 @@ Pi extension — type `/wechat` in pi, scan QR code in terminal, chat with Pi fr
 
 ## Install
 
-### From npm (recommended)
+### From git (recommended)
 
 ```bash
-pi install npm:@wechatbot/pi-agent
+pi install git:github.com/Limour-dev/pi-wechat
 ```
 
 Done. The extension auto-loads on next `pi` session. Type `/wechat` to start.
 
-### From git
-
-```bash
-pi install https://github.com/jiweiyuan/wechatbot
-```
-
 ### Quick test (no install)
 
 ```bash
-pi -e npm:@wechatbot/pi-agent
+pi -e git:github.com/Limour-dev/pi-wechat
 ```
 
 ### Manual (local development)
 
 ```bash
-git clone https://github.com/jiweiyuan/wechatbot
-cd wechatbot/pi-agent && npm install
+git clone https://github.com/Limour-dev/pi-wechat.git
+cd pi-wechat && npm install
 
 # Load directly
 pi -e ./src/index.ts
